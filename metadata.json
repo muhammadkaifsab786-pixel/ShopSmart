@@ -1,0 +1,6 @@
+{
+  "name": "ShopSmart",
+  "description": "A modern, fully SEO-optimized Online Shopping website featuring AI-powered semantic search, structural schema markup, and rapid delivery for electronics and mobile accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
